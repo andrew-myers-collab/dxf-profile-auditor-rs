@@ -1,5 +1,7 @@
 # dxf-profile-auditor-rs
 
+[![ci](https://github.com/andrew-myers-collab/dxf-profile-auditor-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/dxf-profile-auditor-rs/actions/workflows/ci.yml)
+
 A Rust port of `dxf-profile-auditor` (C++). Same rules, same rule IDs, same numbers, same exit codes, on the
 same synthetic data, so that a reader can compare the two implementations.
 
