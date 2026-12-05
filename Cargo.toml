@@ -1,0 +1,17 @@
+[package]
+name = "dxf-profile-auditor-rs"
+version = "1.0.0"
+edition = "2021"
+description = "Check flat-pattern ASCII DXF files: open contours, duplicates, zero-length entities, bounding box, cut length."
+license = "MIT"
+publish = false
+
+[lib]
+name = "dxfaudit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dxfaudit"
+path = "src/main.rs"
+
+[dependencies]
